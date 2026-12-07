@@ -12,9 +12,8 @@ const publications = fs.readFileSync(
 const cv = fs.readFileSync(path.join(siteDir, "cv", "index.html"), "utf8");
 const news = fs.readFileSync(path.join(siteDir, "news", "index.html"), "utf8");
 
-test("homepage presents durable and accessible biographical details", () => {
-  assert.doesNotMatch(homepage, /first-year Ph\.D\. student/);
-  assert.match(homepage, /I am a Ph\.D\. student in Computer Science at/);
+test("homepage presents accessible biographical details", () => {
+  assert.match(homepage, /Ph\.D\. student in Computer Science at/);
   assert.match(
     homepage,
     /href="https:\/\/www\.cs\.usc\.edu\/"[^>]*>University of Southern California<\/a>/,

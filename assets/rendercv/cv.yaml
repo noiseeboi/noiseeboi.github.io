@@ -44,49 +44,6 @@ cv:
         summary:
         highlights:
           - Cum Laude
-    experience:
-      - company: '*Graduate Research Assistant*'
-        position: 'University of Southern California'
-        date:
-        start_date: 2025-09
-        end_date: present
-        location:
-        summary:
-        highlights:
-          - "Developed EPSVec (ICML 2026), a novel method for efficient and private **synthetic data generation** via representation engineering."
-          - "Focusing on the foundations of **trustworthy AI**, including understanding decision-making capabilities of LLM agents and designing alignment-focused sampling mechanisms."
-      - company: '*Research Intern*'
-        position: Sooth Labs
-        date:
-        start_date: 2026-05
-        end_date: 2026-08
-        location:
-        summary:
-        highlights:
-          - Hosted by Dr. Russ Salakhutdinov and Dr. Yaser Sheikh.
-          - Developing the state-of-the-art agent harness for long-horizon event forecasting. 
-      - company: '*Undergraduate Research Assistant*'
-        position: 'University of Chicago'
-        date:
-        start_date: 2024-06
-        end_date: 2025-08
-        location:
-        summary:
-        highlights:
-          - "Led the development of [Prophet Arena](https://prophetarena.co), a live **prediction benchmark** evaluating LLMs' ability to retrieve and aggregate evidence for probabilistic forecasting. Published at ICLR 2026; [has over 450k views on X](https://x.com/ProphetArena/status/1956928877106004430?s=20)."
-          - "Featured by major outlets, including [The Atlantic](https://www.theatlantic.com/technology/2026/02/ai-prediction-human-forecasters/685955/), [Yahoo Finance](https://finance.yahoo.com/news/ai-now-matches-prediction-markets-230346352.html), and [The Dispatch](https://thedispatch.com/article/ai-forecasting-national-security-intelligence/)."
-
-      - company: '*Software Development Intern*'
-        position: Amazon Web Services (AWS)
-        date:
-        start_date: 2023-06
-        end_date: 2023-09
-        location:
-        summary:
-        highlights:
-          - Led the development and coordination of a novel account resource termination pipeline for all AWS accounts with fraudulent data and activity. Project lead to $11 million dollars of savings in first six months of deployment.
-          - Implemented a proactive security module for AWS account-related operations and designed multi-stage integration tests.
-          - Internship led to successful return offer.
     publications:
       - title: 'LLM-as-a-Prophet: Understanding Predictive Intelligence with Prophet Arena'
         authors:
@@ -96,11 +53,16 @@ cv:
           - 'Anri Gu\*'
           - 'Jibang Wu'
           - 'Haifeng Xu'
-        summary:
+        summary: >-
+          Featured in [WIRED](https://www.wired.com/story/i-put-ai-agents-in-charge-of-a-fantasy-team/),
+          [The Atlantic](https://www.theatlantic.com/technology/2026/02/ai-prediction-human-forecasters/685955/),
+          [Yahoo Finance](https://finance.yahoo.com/news/ai-now-matches-prediction-markets-230346352.html),
+          and [The Dispatch](https://thedispatch.com/article/ai-forecasting-national-security-intelligence/).
+          Also mentioned by [Thinking Machines Lab](https://thinkingmachines.ai/news/introducing-inkling/).
         doi: 
         url: https://doi.org/10.48550/arXiv.2510.17638
         journal:
-        date: '**ICLR** 2026'
+        date: 'Accepted at **ICLR** 2026'
       - title: 'EPSVec: Efficient and Private Synthetic Data Generation via Data Vectors'
         authors:
           - 'Amin Banayeeanzade\*'
@@ -116,7 +78,7 @@ cv:
         doi: 
         url: https://doi.org/10.48550/arXiv.2602.21218
         journal:
-        date: '**ICML** 2026'
+        date: 'Accepted at **ICML** 2026'
       - title: 'Sampling More, Getting Less: Calibration is the Diversity Bottleneck in LLMs'
         authors:
           - 'Amin Banayeeanzade\*'
@@ -132,17 +94,60 @@ cv:
         url: https://doi.org/10.48550/arXiv.2605.11128
         journal:
         date: 'In submission'
-      - title: 'Psychological Steering via Calibrated Activation Injections'
-        authors:
-          - 'Leonardo Blas'
-          - '**Qingchuan Yang**'
-          - 'Robin Jia'
-          - 'Emilio Ferrara'
+      # - title: 'Psychological Steering via Calibrated Activation Injections'
+      #   authors:
+      #     - 'Leonardo Blas'
+      #     - '**Qingchuan Yang**'
+      #     - 'Robin Jia'
+      #     - 'Emilio Ferrara'
+      #   summary:
+      #   doi: 
+      #   url: 
+      #   journal:
+      #   date: 'In submission'
+    experience:
+      - company: '*Graduate Research Assistant*'
+        position: 'University of Southern California'
+        date:
+        start_date: 2025-09
+        end_date: present
+        location:
         summary:
-        doi: 
-        url: 
-        journal:
-        date: 'In submission'
+        highlights:
+          - "Developed EPSVec (ICML 2026), a novel method for efficient and private **synthetic data generation** via representation engineering."
+          - "Studied LLM lack of **generation diversity** by characterizing the impact of token-level distributional properties; developed token-level proxies for measuring and improving diversity."
+          - "Focusing on the foundations of **trustworthy AI**, including understanding agentic decision-making in AI delegation and designing auditing methods for AI systems."
+      - company: '*Research Intern*'
+        position: Sooth Labs
+        date:
+        start_date: 2026-05
+        end_date: 2026-08
+        location:
+        summary:
+        highlights:
+          - Hosted by Dr. Russ Salakhutdinov and Dr. Yaser Sheikh.
+          - Worked on large-scale forecasting evaluation and building the state-of-the-art agent harness for long-horizon event forecasting.
+      - company: '*Undergraduate Research Assistant*'
+        position: 'University of Chicago'
+        date:
+        start_date: 2024-06
+        end_date: 2025-08
+        location:
+        summary:
+        highlights:
+          - "Led the development of [Prophet Arena](https://prophetarena.co), a live **prediction benchmark** evaluating LLMs' ability to retrieve and aggregate evidence for probabilistic forecasting. Published at ICLR 2026; [has over 450k views on X](https://x.com/ProphetArena/status/1956928877106004430?s=20)."
+
+      - company: '*Software Development Intern*'
+        position: Amazon Web Services (AWS)
+        date:
+        start_date: 2023-06
+        end_date: 2023-09
+        location:
+        summary:
+        highlights:
+          - Led the development and coordination of a novel account resource termination pipeline for all AWS accounts with fraudulent data and activity. Project lead to $11 million dollars of savings in first six months of deployment.
+          - Implemented a proactive security module for AWS account-related operations and designed multi-stage integration tests.
+          - Internship led to successful return offer.
     selected_honors:
       - bullet: USC Viterbi School of Engineering Fellowship (2025-2026)
       - bullet: UChicago Dean's List (2020-2021, 2023-2024)
@@ -153,3 +158,6 @@ cv:
         details: NeurIPS 2026
 design:
   theme: moderncv
+  templates:
+    publication_entry:
+      main_column: "**TITLE**\nAUTHORS\nURL (JOURNAL)\nSUMMARY"

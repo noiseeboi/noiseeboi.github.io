@@ -7,6 +7,7 @@ subtitle:
 profile:
   align: right
   image: prof_pic.jpg
+  image_alt: Portrait of Qingchuan (Tony) Yang
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Los Angeles, CA</p>

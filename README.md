@@ -20,6 +20,26 @@ docker compose up        # serves at http://localhost:8080
 bundle install && bundle exec jekyll serve
 ```
 
+## Render the CV PDF
+
+One-time setup with Python 3.12:
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+After editing `assets/rendercv/cv.yaml`, run from the repository root:
+
+```bash
+source .venv/bin/activate
+npm run render:cv
+```
+
+This uses `assets/rendercv/settings.yaml` and writes
+`assets/pdf/Qingchuan_Tony_Yang_CV.pdf`.
+
 ## Deployment
 
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the site

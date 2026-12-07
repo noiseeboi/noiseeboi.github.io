@@ -1,5 +1,6 @@
 {
   "scripts": {
+    "render:cv": "rendercv render assets/rendercv/cv.yaml --settings assets/rendercv/settings.yaml",
     "lint:prettier": "prettier . --check",
     "lint:style-contract": "node test/style_contract.js",
     "test:visual": "playwright test --config test/visual/playwright.config.js",

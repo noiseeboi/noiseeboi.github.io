@@ -26,8 +26,12 @@ latest_posts:
   limit: 3
 ---
 
-I am a first-year Ph.D. student in Computer Science at the **University of Southern California**, most fortunate to be advised by [Prof. Sai Praneeth Karimireddy](https://spkreddy.org).
+I am a second-year Ph.D. student in Computer Science at the **University of Southern California**, most fortunate to be advised by [Prof. Sai Praneeth Karimireddy](https://spkreddy.org).
 
-My research centers on **trustworthy AI**, with a focus on the **predictive intelligence** of large language models: how they reason under uncertainty and produce well-calibrated forecasts of future events. This question runs through [Prophet Arena](https://prophetarena.co), a live benchmark for LLM forecasting, and into broader work on the **calibration**, **alignment**, and **privacy** of the models we increasingly rely on to make decisions.
+My research interests are broadly in Trustworthy AI. More specifically, I currently care about **where/how we can trust delegating tasks to AI**. AI agents are now trusted to take over a big proportion of our everyday life, individually and collectively. However, we still lack understanding of how AI makes decisions in the complex scenarios we throw them in. 
+
+"Trustworthy AI," from my lens, can refer to a few things: How can we preserve the users' **privacy** both in single user interactions and multi-agent interactions (what does privacy even mean in this new human-AI interaction era)? Does AI truly understand **user intention** and what happens when we think it doesn't? How can we **trace and attribute concerns/failures** in AI systems? 
+
+<!-- I guess in one sentence, I am curious about the decision-making process of AI in face of the abundance of noisy input data: from humans and AI themselves.  -->
 
 Previously, I completed my M.S. in Statistics and my B.S. in Computer Science (with Honors) and Statistics at the **University of Chicago**, where I was incredibly lucky to be part of [SIGMA Lab](https://www.haifeng-xu.com/sigma/), led by [Prof. Haifeng Xu](https://www.haifeng-xu.com/).
